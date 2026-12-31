@@ -1,0 +1,2352 @@
+{
+  "version": "1.0.0",
+  "count": 391,
+  "terms": {
+    "stochastic": {
+      "word": "Stochastic",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Randomly determined; having a random probability distribution or pattern that may be analyzed statistically but not predicted precisely."
+    },
+    "hallucination": {
+      "word": "Hallucination",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "In AI, when a language model generates confident-sounding information that is factually false or fabricated."
+    },
+    "backpropagation": {
+      "word": "Backpropagation",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "An algorithm used to train neural networks by calculating the gradient of the loss function and adjusting weights backward."
+    },
+    "inference": {
+      "word": "Inference",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "In AI, the phase where a trained model uses new input data to make predictions or generate outputs."
+    },
+    "latency": {
+      "word": "Latency",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The delay between a user's action or request and the system's response."
+    },
+    "heuristic": {
+      "word": "Heuristic",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "A practical problem-solving shortcut or rule-of-thumb that is not guaranteed to be optimal, but is sufficient for immediate goals."
+    },
+    "deterministic": {
+      "word": "Deterministic",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Describing a system or algorithm where the same input always produces the exact same output with no randomness."
+    },
+    "emergent": {
+      "word": "Emergent",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Describing complex properties or behaviors that arise from simpler parts interacting, which the individual parts do not possess alone."
+    },
+    "anthropomorphic": {
+      "word": "Anthropomorphic",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Attributing human traits, emotions, or intentions to non-human entities like AI or animals."
+    },
+    "singularity": {
+      "word": "Singularity",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "A hypothetical future point where technological growth\u2014especially AI\u2014becomes uncontrollable and irreversible."
+    },
+    "ontology": {
+      "word": "Ontology",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "A formal representation of a set of concepts within a domain and the relationships between those concepts."
+    },
+    "idempotent": {
+      "word": "Idempotent",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "An operation that produces the same result no matter how many times it is applied after the first time."
+    },
+    "asynchronous": {
+      "word": "Asynchronous",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Occurring independently of the main program flow, allowing tasks to run without waiting for each other to finish."
+    },
+    "decentralized": {
+      "word": "Decentralized",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Distributed across multiple nodes or authorities rather than controlled by a single central entity."
+    },
+    "cryptographic": {
+      "word": "Cryptographic",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Relating to techniques for secure communication and data protection using mathematical codes."
+    },
+    "refactoring": {
+      "word": "Refactoring",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "Restructuring existing computer code to improve readability and maintainability without changing its external behavior."
+    },
+    "scalability": {
+      "word": "Scalability",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The capability of a system or network to handle a growing amount of work or expand to accommodate growth."
+    },
+    "telemetry": {
+      "word": "Telemetry",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The automated collection and transmission of data from remote sources for monitoring and analysis."
+    },
+    "obsolescence": {
+      "word": "Obsolescence",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The process of becoming outdated and no longer used or useful."
+    },
+    "ubiquitous": {
+      "word": "Ubiquitous",
+      "category": "General",
+      "pos": "adjective",
+      "meaning": "Present, appearing, or found everywhere at the same time."
+    },
+    "algorithmic": {
+      "word": "Algorithmic",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Relating to or using a step-by-step set of rules or calculations to solve a problem."
+    },
+    "autonomous": {
+      "word": "Autonomous",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Having the freedom to act independently or govern itself without human intervention."
+    },
+    "bandwidth": {
+      "word": "Bandwidth",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The maximum rate of data transfer across a network, or figuratively, a person's mental capacity to handle tasks."
+    },
+    "quantization": {
+      "word": "Quantization",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "Reducing the precision of numbers (e.g., model weights) to make AI models smaller and faster to run."
+    },
+    "tokenization": {
+      "word": "Tokenization",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "Breaking text down into smaller units (tokens) such as words or subwords for processing by a language model."
+    },
+    "multimodal": {
+      "word": "Multimodal",
+      "category": "AI & Tech",
+      "pos": "adjective",
+      "meaning": "Capable of processing or combining multiple types of data, such as text, images, audio, and video."
+    },
+    "alignment": {
+      "word": "Alignment",
+      "category": "AI & Tech",
+      "pos": "noun",
+      "meaning": "The field of ensuring AI systems act in accordance with human values, goals, and safety intentions."
+    },
+    "quantitative easing": {
+      "word": "Quantitative easing",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A monetary policy where a central bank buys financial assets to inject money into the economy and lower interest rates."
+    },
+    "arbitrage": {
+      "word": "Arbitrage",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "Buying and selling the same asset in different markets simultaneously to profit from tiny price differences."
+    },
+    "liquidity": {
+      "word": "Liquidity",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "How quickly and easily an asset can be converted into cash without significantly affecting its price."
+    },
+    "fiat": {
+      "word": "Fiat",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "Government-issued currency that is not backed by a physical commodity like gold, deriving value from trust in the issuer."
+    },
+    "macroeconomic": {
+      "word": "Macroeconomic",
+      "category": "Finance",
+      "pos": "adjective",
+      "meaning": "Relating to the large-scale economic factors of an entire country or global economy, such as GDP, inflation, and unemployment."
+    },
+    "stagflation": {
+      "word": "Stagflation",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A tough economic condition combining slow economic growth, high unemployment, and rising inflation."
+    },
+    "solvency": {
+      "word": "Solvency",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "The ability of a company or individual to meet long-term financial obligations and debts."
+    },
+    "insolvency": {
+      "word": "Insolvency",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "The state of being unable to pay debts as they come due."
+    },
+    "collateral": {
+      "word": "Collateral",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "An asset pledged by a borrower to a lender as security for a loan."
+    },
+    "amortization": {
+      "word": "Amortization",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "Gradually paying off a debt or writing off the initial cost of an intangible asset over time."
+    },
+    "fiduciary": {
+      "word": "Fiduciary",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A person or organization legally and ethically bound to act in the best financial interest of another party."
+    },
+    "leverage": {
+      "word": "Leverage",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "Using borrowed capital to increase the potential return of an investment\u2014which also magnifies potential losses."
+    },
+    "volatility": {
+      "word": "Volatility",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "The degree of rapid, unpredictable variation in the price of a financial asset over time."
+    },
+    "derivative": {
+      "word": "Derivative",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A financial contract whose value is derived from the performance of an underlying asset, index, or rate."
+    },
+    "oligopoly": {
+      "word": "Oligopoly",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A market structure in which a small number of large firms dominate an industry."
+    },
+    "externality": {
+      "word": "Externality",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A side effect or consequence of an economic activity that affects unrelated third parties (e.g., pollution)."
+    },
+    "austerity": {
+      "word": "Austerity",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "Strict economic policies a government uses to reduce public debt by cutting spending or raising taxes."
+    },
+    "valuation": {
+      "word": "Valuation",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "The analytical process of determining the current or projected worth of an asset or company."
+    },
+    "inflationary": {
+      "word": "Inflationary",
+      "category": "Finance",
+      "pos": "adjective",
+      "meaning": "Causing or characterized by a general increase in prices and fall in the purchasing value of money."
+    },
+    "deflationary": {
+      "word": "Deflationary",
+      "category": "Finance",
+      "pos": "adjective",
+      "meaning": "Relating to a general decline in prices for goods and services, often tied to shrinking money supply or credit."
+    },
+    "subsidy": {
+      "word": "Subsidy",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A sum of money granted by the government to assist an industry or business so the price of a commodity remains low."
+    },
+    "tariff": {
+      "word": "Tariff",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "A tax or duty imposed by a government on imported or exported goods."
+    },
+    "equity": {
+      "word": "Equity",
+      "category": "Finance",
+      "pos": "noun",
+      "meaning": "The value of ownership in an asset or company after subtracting all debts and liabilities."
+    },
+    "compound": {
+      "word": "Compound",
+      "category": "Finance",
+      "pos": "verb",
+      "meaning": "To generate earnings on both an initial investment and the accumulated interest from previous periods."
+    },
+    "cognitive dissonance": {
+      "word": "Cognitive dissonance",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "Mental discomfort experienced when holding two conflicting beliefs, values, or attitudes simultaneously."
+    },
+    "neuroplasticity": {
+      "word": "Neuroplasticity",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The brain's ability to reorganize itself by forming new neural connections throughout life."
+    },
+    "metacognition": {
+      "word": "Metacognition",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "Awareness and understanding of one's own thought processes\u2014literally 'thinking about thinking.'"
+    },
+    "confirmation bias": {
+      "word": "Confirmation bias",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The tendency to search for, interpret, and remember information in a way that confirms one's preexisting beliefs."
+    },
+    "availability heuristic": {
+      "word": "Availability heuristic",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "A mental shortcut that relies on immediate examples that come to mind when evaluating a topic or decision."
+    },
+    "placebo": {
+      "word": "Placebo",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "A harmless, inactive treatment that produces a real perceived or physiological benefit because the recipient believes it works."
+    },
+    "nocebo": {
+      "word": "Nocebo",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "A negative effect caused by a person's expectation or belief that a treatment or situation will cause harm."
+    },
+    "dopamine": {
+      "word": "Dopamine",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "A neurotransmitter key to motivation, reward-seeking behavior, focus, and pleasure."
+    },
+    "cortisol": {
+      "word": "Cortisol",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "The body's primary stress hormone, which regulates metabolism, inflammation, and the fight-or-flight response."
+    },
+    "serotonin": {
+      "word": "Serotonin",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "A neurotransmitter involved in regulating mood, sleep, appetite, and emotional stability."
+    },
+    "amygdala": {
+      "word": "Amygdala",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "An almond-shaped brain region central to processing fear, threat detection, and emotional memories."
+    },
+    "prefrontal cortex": {
+      "word": "Prefrontal cortex",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "The front part of the brain responsible for executive functions like planning, impulse control, and rational decision-making."
+    },
+    "synapse": {
+      "word": "Synapse",
+      "category": "Neuroscience",
+      "pos": "noun",
+      "meaning": "The microscopic junction between two neurons across which chemical or electrical signals pass."
+    },
+    "altruism": {
+      "word": "Altruism",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "Selfless concern for the well-being of others without expecting anything in return."
+    },
+    "narcissism": {
+      "word": "Narcissism",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "Excessive self-absorption, grandiosity, and a lack of empathy for others."
+    },
+    "introspection": {
+      "word": "Introspection",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The examination or observation of one's own mental and emotional processes."
+    },
+    "catharsis": {
+      "word": "Catharsis",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The process of releasing strong or repressed emotions, providing psychological relief."
+    },
+    "intrinsic": {
+      "word": "Intrinsic",
+      "category": "Psychology",
+      "pos": "adjective",
+      "meaning": "Belonging naturally; driven by internal satisfaction rather than external rewards."
+    },
+    "extrinsic": {
+      "word": "Extrinsic",
+      "category": "Psychology",
+      "pos": "adjective",
+      "meaning": "Coming from outside; driven by external rewards like money, praise, or avoiding punishment."
+    },
+    "resilience": {
+      "word": "Resilience",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The capacity to recover quickly from difficulties, stress, or adversity."
+    },
+    "subconscious": {
+      "word": "Subconscious",
+      "category": "Psychology",
+      "pos": "noun",
+      "meaning": "The part of the mind not currently in focal awareness that still influences behavior and feelings."
+    },
+    "epistemology": {
+      "word": "Epistemology",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The branch of philosophy studying the nature, origin, and limits of human knowledge."
+    },
+    "existentialism": {
+      "word": "Existentialism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A philosophy emphasizing individual existence, freedom, and choice in creating meaning in a seemingly meaningless universe."
+    },
+    "nihilism": {
+      "word": "Nihilism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The belief that life has no intrinsic meaning, purpose, or objective moral value."
+    },
+    "stoicism": {
+      "word": "Stoicism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "An ancient philosophy teaching virtue, self-control, and equanimity by focusing only on what is within one's control."
+    },
+    "utilitarianism": {
+      "word": "Utilitarianism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "An ethical theory that the best action is the one that maximizes overall happiness and reduces suffering."
+    },
+    "deontology": {
+      "word": "Deontology",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "An ethical framework judging morality by adherence to rules and duties rather than consequences."
+    },
+    "solipsism": {
+      "word": "Solipsism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The philosophical idea that only one's own mind is sure to exist."
+    },
+    "determinism": {
+      "word": "Determinism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The doctrine that all events, including human choices, are ultimately determined by prior causes."
+    },
+    "dialectic": {
+      "word": "Dialectic",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A method of investigating truth through reasoned dialogue and resolving contradictions between opposing ideas."
+    },
+    "syllogism": {
+      "word": "Syllogism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A form of deductive reasoning where a conclusion is drawn from two given premises."
+    },
+    "fallacy": {
+      "word": "Fallacy",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A mistaken belief or flawed reasoning that invalidates an argument."
+    },
+    "strawman": {
+      "word": "Strawman",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A logical fallacy of misrepresenting an opponent's argument to make it easier to attack."
+    },
+    "ad hominem": {
+      "word": "Ad hominem",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "Attacking the character or motive of a person making an argument rather than addressing the argument itself."
+    },
+    "paradox": {
+      "word": "Paradox",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A seemingly absurd or self-contradictory statement that may nonetheless be true."
+    },
+    "dichotomy": {
+      "word": "Dichotomy",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A division or contrast between two things that are represented as entirely opposed or different."
+    },
+    "axiom": {
+      "word": "Axiom",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "A statement or proposition regarded as self-evidently true and used as a starting point for reasoning."
+    },
+    "empirical": {
+      "word": "Empirical",
+      "category": "Philosophy",
+      "pos": "adjective",
+      "meaning": "Based on observation, experiment, and sensory experience rather than pure theory or logic."
+    },
+    "a priori": {
+      "word": "A priori",
+      "category": "Philosophy",
+      "pos": "adjective",
+      "meaning": "Knowledge or reasoning derived from theoretical deduction rather than empirical observation."
+    },
+    "pragmatism": {
+      "word": "Pragmatism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "An approach that evaluates theories or beliefs in terms of the practical success of their application."
+    },
+    "hedonism": {
+      "word": "Hedonism",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The pursuit of pleasure and sensory gratification as the highest good."
+    },
+    "phenomenology": {
+      "word": "Phenomenology",
+      "category": "Philosophy",
+      "pos": "noun",
+      "meaning": "The philosophical study of structures of consciousness as experienced from the first-person point of view."
+    },
+    "entropy": {
+      "word": "Entropy",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A measure of disorder or randomness in a system; in thermodynamics, energy unavailable to do useful work."
+    },
+    "thermodynamics": {
+      "word": "Thermodynamics",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "The branch of physics dealing with heat, energy, work, and their transformations."
+    },
+    "entanglement": {
+      "word": "Entanglement",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A quantum phenomenon where particles become interconnected so the state of one instantly correlates with the other, regardless of distance."
+    },
+    "superposition": {
+      "word": "Superposition",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A quantum principle where a system exists in multiple possible states simultaneously until measured."
+    },
+    "homeostasis": {
+      "word": "Homeostasis",
+      "category": "Biology",
+      "pos": "noun",
+      "meaning": "The tendency of a living organism or system to maintain stable internal conditions despite external changes."
+    },
+    "epigenetics": {
+      "word": "Epigenetics",
+      "category": "Biology",
+      "pos": "noun",
+      "meaning": "The study of how behaviors and environment cause changes that affect the way genes work without altering the DNA sequence."
+    },
+    "symbiotic": {
+      "word": "Symbiotic",
+      "category": "Biology",
+      "pos": "adjective",
+      "meaning": "Involving close, often mutually beneficial interaction between two different organisms or groups."
+    },
+    "catalyst": {
+      "word": "Catalyst",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A substance that speeds up a chemical reaction without being consumed\u2014or an event that precipitates major change."
+    },
+    "isotope": {
+      "word": "Isotope",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "Variants of a chemical element with the same number of protons but different numbers of neutrons."
+    },
+    "anomaly": {
+      "word": "Anomaly",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "Something that deviates from what is standard, normal, or expected."
+    },
+    "hypothesis": {
+      "word": "Hypothesis",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A proposed explanation made on the basis of limited evidence as a starting point for investigation."
+    },
+    "equilibrium": {
+      "word": "Equilibrium",
+      "category": "Science",
+      "pos": "noun",
+      "meaning": "A state in which opposing forces or influences are balanced."
+    },
+    "metabolism": {
+      "word": "Metabolism",
+      "category": "Biology",
+      "pos": "noun",
+      "meaning": "The chemical processes within a living organism that convert food into energy and maintain life."
+    },
+    "pathogen": {
+      "word": "Pathogen",
+      "category": "Biology",
+      "pos": "noun",
+      "meaning": "A bacterium, virus, or other microorganism that can cause disease."
+    },
+    "sovereignty": {
+      "word": "Sovereignty",
+      "category": "Geopolitics",
+      "pos": "noun",
+      "meaning": "Supreme power or authority of a state to govern itself without outside interference."
+    },
+    "hegemony": {
+      "word": "Hegemony",
+      "category": "Geopolitics",
+      "pos": "noun",
+      "meaning": "Political, economic, or cultural dominance of one nation or group over others."
+    },
+    "geopolitics": {
+      "word": "Geopolitics",
+      "category": "Geopolitics",
+      "pos": "noun",
+      "meaning": "Politics, especially international relations, as influenced by geographical factors."
+    },
+    "jurisdiction": {
+      "word": "Jurisdiction",
+      "category": "Law",
+      "pos": "noun",
+      "meaning": "The official legal authority to make decisions, enforce laws, and administer justice in a territory or domain."
+    },
+    "precedent": {
+      "word": "Precedent",
+      "category": "Law",
+      "pos": "noun",
+      "meaning": "An earlier event or legal decision regarded as an example or rule to be followed in subsequent similar cases."
+    },
+    "authoritarian": {
+      "word": "Authoritarian",
+      "category": "Geopolitics",
+      "pos": "adjective",
+      "meaning": "Favoring or enforcing strict obedience to authority at the expense of personal freedom."
+    },
+    "meritocracy": {
+      "word": "Meritocracy",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "A system in which advancement and leadership are based on individual ability and achievement."
+    },
+    "plutocracy": {
+      "word": "Plutocracy",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "A society or government controlled by the wealthy."
+    },
+    "bureaucracy": {
+      "word": "Bureaucracy",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "A system of government or organization with rigid administrative procedures and many layers of officials."
+    },
+    "polarization": {
+      "word": "Polarization",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "Division into two sharply contrasting groups, opinions, or beliefs."
+    },
+    "gentrification": {
+      "word": "Gentrification",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "The process of renovating a deteriorated urban neighborhood, often displacing lower-income residents."
+    },
+    "diaspora": {
+      "word": "Diaspora",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "The dispersion or spread of a people from their original homeland."
+    },
+    "litigation": {
+      "word": "Litigation",
+      "category": "Law",
+      "pos": "noun",
+      "meaning": "The process of taking legal action or resolving a dispute in court."
+    },
+    "arbitration": {
+      "word": "Arbitration",
+      "category": "Law",
+      "pos": "noun",
+      "meaning": "The use of an independent third-party arbitrator to settle a dispute outside of court."
+    },
+    "impunity": {
+      "word": "Impunity",
+      "category": "Law",
+      "pos": "noun",
+      "meaning": "Exemption from punishment or freedom from the injurious consequences of an action."
+    },
+    "consensus": {
+      "word": "Consensus",
+      "category": "Society",
+      "pos": "noun",
+      "meaning": "General agreement among a group of people."
+    },
+    "esoteric": {
+      "word": "Esoteric",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Intended for or likely to be understood by only a small number of people with specialized knowledge."
+    },
+    "ephemeral": {
+      "word": "Ephemeral",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Lasting for a very short time; fleeting."
+    },
+    "ambiguous": {
+      "word": "Ambiguous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Open to more than one interpretation; not having one obvious meaning."
+    },
+    "ambivalent": {
+      "word": "Ambivalent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having mixed feelings or contradictory ideas about something or someone."
+    },
+    "anachronism": {
+      "word": "Anachronism",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Something belonging to a period other than that in which it exists; out of place in time."
+    },
+    "antithesis": {
+      "word": "Antithesis",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person or thing that is the direct opposite of someone or something else."
+    },
+    "archetype": {
+      "word": "Archetype",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A very typical example of a certain person or thing; an original model."
+    },
+    "astute": {
+      "word": "Astute",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing an ability to accurately assess situations or people and turn them to one's advantage."
+    },
+    "audacious": {
+      "word": "Audacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Showing a willingness to take surprisingly bold risks."
+    },
+    "benevolent": {
+      "word": "Benevolent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Well-meaning, kind, and charitable."
+    },
+    "cacophony": {
+      "word": "Cacophony",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A harsh, discordant mixture of sounds."
+    },
+    "candid": {
+      "word": "Candid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Truthful and straightforward; frank."
+    },
+    "capricious": {
+      "word": "Capricious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Given to sudden and unaccountable changes of mood or behavior."
+    },
+    "clandestine": {
+      "word": "Clandestine",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Kept secret or done secretively, especially because illicit."
+    },
+    "coalesce": {
+      "word": "Coalesce",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To come together to form one mass or whole."
+    },
+    "cogent": {
+      "word": "Cogent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Clear, logical, and convincing."
+    },
+    "complacent": {
+      "word": "Complacent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Showing smug or uncritical satisfaction with oneself or one's achievements."
+    },
+    "conundrum": {
+      "word": "Conundrum",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A confusing and difficult problem or question."
+    },
+    "corroborate": {
+      "word": "Corroborate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To confirm or give support to a statement, theory, or finding."
+    },
+    "cryptic": {
+      "word": "Cryptic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having a meaning that is mysterious or obscure."
+    },
+    "cynical": {
+      "word": "Cynical",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Believing that people are motivated purely by self-interest; distrustful of human sincerity."
+    },
+    "debilitate": {
+      "word": "Debilitate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make someone or something weak and infirm."
+    },
+    "deference": {
+      "word": "Deference",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Humble submission and respect."
+    },
+    "deleterious": {
+      "word": "Deleterious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Causing harm or damage."
+    },
+    "delineate": {
+      "word": "Delineate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To describe or portray something precisely."
+    },
+    "demagogue": {
+      "word": "Demagogue",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A political leader who seeks support by appealing to popular desires and prejudices rather than rational argument."
+    },
+    "denigrate": {
+      "word": "Denigrate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To criticize unfairly; disparage."
+    },
+    "diatribe": {
+      "word": "Diatribe",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A forceful and bitter verbal attack against someone or something."
+    },
+    "didactic": {
+      "word": "Didactic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Intended to teach, particularly in having moral instruction as an ulterior motive."
+    },
+    "disparate": {
+      "word": "Disparate",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Essentially different in kind; not allowing comparison."
+    },
+    "disseminate": {
+      "word": "Disseminate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To spread or disperse information widely."
+    },
+    "dogmatic": {
+      "word": "Dogmatic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Inclined to lay down principles as incontrovertibly true without evidence."
+    },
+    "dubious": {
+      "word": "Dubious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Hesitating or doubting; not to be relied upon."
+    },
+    "eclectic": {
+      "word": "Eclectic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Deriving ideas, style, or taste from a broad and diverse range of sources."
+    },
+    "efficacious": {
+      "word": "Efficacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Successful in producing a desired or intended result; effective."
+    },
+    "egregious": {
+      "word": "Egregious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Outstandingly bad; shocking."
+    },
+    "elucidate": {
+      "word": "Elucidate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make something clear; explain."
+    },
+    "emulate": {
+      "word": "Emulate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To match or surpass a person or achievement, typically by imitation."
+    },
+    "enervate": {
+      "word": "Enervate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To cause someone to feel drained of energy or vitality."
+    },
+    "engender": {
+      "word": "Engender",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To cause or give rise to a feeling, situation, or condition."
+    },
+    "enigma": {
+      "word": "Enigma",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person or thing that is mysterious, puzzling, or difficult to understand."
+    },
+    "entrench": {
+      "word": "Entrench",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To establish an attitude, habit, or belief so firmly that change is very difficult."
+    },
+    "equivocal": {
+      "word": "Equivocal",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Open to more than one interpretation; deliberately ambiguous."
+    },
+    "eradicate": {
+      "word": "Eradicate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To destroy completely; put an end to."
+    },
+    "erudite": {
+      "word": "Erudite",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing great knowledge or learning."
+    },
+    "euphemism": {
+      "word": "Euphemism",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A mild or indirect word substituted for one considered too harsh or blunt."
+    },
+    "exacerbate": {
+      "word": "Exacerbate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make a problem, bad situation, or negative feeling worse."
+    },
+    "exonerate": {
+      "word": "Exonerate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To absolve someone from blame for a fault or wrongdoing."
+    },
+    "expedite": {
+      "word": "Expedite",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make an action or process happen sooner or be accomplished more quickly."
+    },
+    "extrapolate": {
+      "word": "Extrapolate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To extend the application of a method or conclusion to an unknown situation by assuming existing trends will continue."
+    },
+    "facetious": {
+      "word": "Facetious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Treating serious issues with deliberately inappropriate humor."
+    },
+    "fastidious": {
+      "word": "Fastidious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Very attentive to and concerned about accuracy and detail."
+    },
+    "feasible": {
+      "word": "Feasible",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Possible to do easily or conveniently."
+    },
+    "formidable": {
+      "word": "Formidable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Inspiring fear or respect through being impressively large, powerful, intense, or capable."
+    },
+    "fortuitous": {
+      "word": "Fortuitous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Happening by a lucky chance; fortunate."
+    },
+    "frivolous": {
+      "word": "Frivolous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not having any serious purpose or value."
+    },
+    "frugal": {
+      "word": "Frugal",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Sparing or economical with regard to money or food."
+    },
+    "galvanize": {
+      "word": "Galvanize",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To shock or excite someone into taking action."
+    },
+    "garrulous": {
+      "word": "Garrulous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Excessively talkative, especially on trivial matters."
+    },
+    "grandiose": {
+      "word": "Grandiose",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Impressive and imposing in appearance or style, especially pretentiously so."
+    },
+    "gregarious": {
+      "word": "Gregarious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Fond of company; sociable."
+    },
+    "harbinger": {
+      "word": "Harbinger",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person or thing that announces or signals the approach of another."
+    },
+    "homogeneous": {
+      "word": "Homogeneous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Of the same kind; alike."
+    },
+    "hyperbole": {
+      "word": "Hyperbole",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Exaggerated statements or claims not meant to be taken literally."
+    },
+    "iconoclast": {
+      "word": "Iconoclast",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person who attacks cherished beliefs or institutions."
+    },
+    "idiosyncrasy": {
+      "word": "Idiosyncrasy",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A mode of behavior or way of thought peculiar to an individual."
+    },
+    "immutable": {
+      "word": "Immutable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Unchanging over time or unable to be changed."
+    },
+    "impartial": {
+      "word": "Impartial",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Treating all rivals or disputants equally; fair and just."
+    },
+    "imperative": {
+      "word": "Imperative",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Of vital importance; crucial."
+    },
+    "impervious": {
+      "word": "Impervious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not allowing fluid to pass through; unable to be affected by."
+    },
+    "impetuous": {
+      "word": "Impetuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Acting or done quickly and without thought or care."
+    },
+    "implicit": {
+      "word": "Implicit",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Implied though not plainly expressed."
+    },
+    "inadvertent": {
+      "word": "Inadvertent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not resulting from or achieved through deliberate planning; accidental."
+    },
+    "incessant": {
+      "word": "Incessant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Continuing without pause or interruption."
+    },
+    "incisive": {
+      "word": "Incisive",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Intelligently analytical and clear-thinking."
+    },
+    "incongruous": {
+      "word": "Incongruous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not in harmony or keeping with the surroundings or other aspects of something."
+    },
+    "indigenous": {
+      "word": "Indigenous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Originating or occurring naturally in a particular place; native."
+    },
+    "indignant": {
+      "word": "Indignant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Feeling or showing anger or annoyance at what is perceived as unfair treatment."
+    },
+    "ineffable": {
+      "word": "Ineffable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Too great or extreme to be expressed or described in words."
+    },
+    "inevitable": {
+      "word": "Inevitable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Certain to happen; unavoidable."
+    },
+    "inexorable": {
+      "word": "Inexorable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Impossible to stop or prevent."
+    },
+    "ingenuous": {
+      "word": "Ingenuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Innocent and unsuspecting."
+    },
+    "inherent": {
+      "word": "Inherent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Existing in something as a permanent, essential, or characteristic attribute."
+    },
+    "innocuous": {
+      "word": "Innocuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not harmful or offensive."
+    },
+    "insidious": {
+      "word": "Insidious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Proceeding in a gradual, subtle way, but with harmful effects."
+    },
+    "insipid": {
+      "word": "Insipid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Lacking flavor; lacking vigor or interest."
+    },
+    "insular": {
+      "word": "Insular",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Ignorant of or uninterested in cultures, ideas, or peoples outside one's own experience."
+    },
+    "intangible": {
+      "word": "Intangible",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Unable to be touched or grasped; not having physical presence."
+    },
+    "intractable": {
+      "word": "Intractable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Hard to control or deal with."
+    },
+    "intrepid": {
+      "word": "Intrepid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Fearless; adventurous."
+    },
+    "inundate": {
+      "word": "Inundate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To overwhelm someone with things or people to be dealt with; flood."
+    },
+    "irrefutable": {
+      "word": "Irrefutable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Impossible to deny or disprove."
+    },
+    "juxtapose": {
+      "word": "Juxtapose",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To place or deal with close together for contrasting effect."
+    },
+    "laconic": {
+      "word": "Laconic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Using very few words."
+    },
+    "latent": {
+      "word": "Latent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Existing but not yet developed or manifest; hidden or concealed."
+    },
+    "lethargic": {
+      "word": "Lethargic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Affected by lethargy; sluggish and apathetic."
+    },
+    "levity": {
+      "word": "Levity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Humor or frivolity, especially the treatment of a serious matter with humor."
+    },
+    "loquacious": {
+      "word": "Loquacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Tending to talk a great deal; talkative."
+    },
+    "lucid": {
+      "word": "Lucid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Expressed clearly; easy to understand."
+    },
+    "magnanimous": {
+      "word": "Magnanimous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Generous or forgiving, especially toward a rival or less powerful person."
+    },
+    "malleable": {
+      "word": "Malleable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Easily influenced; pliable."
+    },
+    "maverick": {
+      "word": "Maverick",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "An unorthodox or independent-minded person."
+    },
+    "mendacious": {
+      "word": "Mendacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not telling the truth; lying."
+    },
+    "mercurial": {
+      "word": "Mercurial",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Subject to sudden or unpredictable changes of mood or mind."
+    },
+    "meticulous": {
+      "word": "Meticulous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Showing great attention to detail; very careful and precise."
+    },
+    "mitigate": {
+      "word": "Mitigate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make less severe, serious, or painful."
+    },
+    "mollify": {
+      "word": "Mollify",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To appease the anger or anxiety of someone."
+    },
+    "mundane": {
+      "word": "Mundane",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Lacking interest or excitement; dull; of this earthly world."
+    },
+    "myopic": {
+      "word": "Myopic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Nearsighted; lacking foresight or intellectual insight."
+    },
+    "nebulous": {
+      "word": "Nebulous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "In the form of a cloud or haze; vague or ill-defined."
+    },
+    "nefarious": {
+      "word": "Nefarious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Wicked or criminal."
+    },
+    "neophyte": {
+      "word": "Neophyte",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person who is new to a subject, skill, or belief."
+    },
+    "nonchalant": {
+      "word": "Nonchalant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Feeling or appearing casually calm and relaxed."
+    },
+    "nuance": {
+      "word": "Nuance",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A subtle difference in or shade of meaning, expression, or sound."
+    },
+    "obdurate": {
+      "word": "Obdurate",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Stubbornly refusing to change one's opinion or course of action."
+    },
+    "obfuscate": {
+      "word": "Obfuscate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To render obscure, unclear, or unintelligible."
+    },
+    "oblivious": {
+      "word": "Oblivious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not aware of or not concerned about what is happening around one."
+    },
+    "obsequious": {
+      "word": "Obsequious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Obedient or attentive to an excessive or servile degree."
+    },
+    "obstinate": {
+      "word": "Obstinate",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Stubbornly refusing to change one's opinion or chosen course of action."
+    },
+    "ominous": {
+      "word": "Ominous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Giving the impression that something bad or unpleasant is going to happen."
+    },
+    "onerous": {
+      "word": "Onerous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Involving an amount of effort and difficulty that is oppressively burdensome."
+    },
+    "opaque": {
+      "word": "Opaque",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not able to be seen through; hard or impossible to understand."
+    },
+    "opulent": {
+      "word": "Opulent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Ostentatiously rich and luxurious or lavish."
+    },
+    "ostentatious": {
+      "word": "Ostentatious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Characterized by vulgar or pretentious display; designed to impress."
+    },
+    "ostracize": {
+      "word": "Ostracize",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To exclude someone from a society or group."
+    },
+    "paradigm": {
+      "word": "Paradigm",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A typical example, pattern, or underlying framework of something."
+    },
+    "paragon": {
+      "word": "Paragon",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person or thing regarded as a perfect example of a particular quality."
+    },
+    "parsimonious": {
+      "word": "Parsimonious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Unwilling to spend money or use resources; stingy."
+    },
+    "partisan": {
+      "word": "Partisan",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Prejudiced in favor of a particular cause."
+    },
+    "paucity": {
+      "word": "Paucity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The presence of something only in small or insufficient quantities; scarcity."
+    },
+    "pedantic": {
+      "word": "Pedantic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Excessively concerned with minor details and rules or displaying academic learning."
+    },
+    "pejorative": {
+      "word": "Pejorative",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Expressing contempt or disapproval."
+    },
+    "penchant": {
+      "word": "Penchant",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A strong or habitual liking for something or tendency to do something."
+    },
+    "perfunctory": {
+      "word": "Perfunctory",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Carried out with a minimum of effort or reflection."
+    },
+    "permeate": {
+      "word": "Permeate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To spread throughout something; pervade."
+    },
+    "pernicious": {
+      "word": "Pernicious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having a harmful effect, especially in a gradual or subtle way."
+    },
+    "perpetuate": {
+      "word": "Perpetuate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make something, typically an undesirable situation, continue indefinitely."
+    },
+    "pervasive": {
+      "word": "Pervasive",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Spreading widely throughout an area or a group of people."
+    },
+    "petulant": {
+      "word": "Petulant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Childishly sulky or bad-tempered."
+    },
+    "placate": {
+      "word": "Placate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To make someone less angry or hostile."
+    },
+    "platitude": {
+      "word": "Platitude",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A remark or statement, especially one with a moral content, that has been used too often to be interesting or thoughtful."
+    },
+    "plausible": {
+      "word": "Plausible",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Seeming reasonable or probable."
+    },
+    "plethora": {
+      "word": "Plethora",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A large or excessive amount of something."
+    },
+    "poignant": {
+      "word": "Poignant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Evoking a keen sense of sadness or regret."
+    },
+    "polemic": {
+      "word": "Polemic",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A strong verbal or written attack on someone or something."
+    },
+    "pragmatic": {
+      "word": "Pragmatic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Dealing with things sensibly and realistically in a way that is based on practical rather than theoretical considerations."
+    },
+    "precarious": {
+      "word": "Precarious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not securely held or in position; dangerously likely to fall or collapse; uncertain."
+    },
+    "preclude": {
+      "word": "Preclude",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To prevent from happening; make impossible."
+    },
+    "precocious": {
+      "word": "Precocious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having developed certain abilities or proclivities at an earlier age than usual."
+    },
+    "precursor": {
+      "word": "Precursor",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person or thing that comes before another of the same kind; a forerunner."
+    },
+    "predilection": {
+      "word": "Predilection",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A preference or special liking for something; a bias in favor of something."
+    },
+    "preposterous": {
+      "word": "Preposterous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Contrary to reason or common sense; utterly absurd or ridiculous."
+    },
+    "presumptuous": {
+      "word": "Presumptuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Failing to observe the limits of what is permitted or appropriate; overconfident."
+    },
+    "pretentious": {
+      "word": "Pretentious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Attempting to impress by affecting greater importance, talent, or culture than is actually possessed."
+    },
+    "prevalent": {
+      "word": "Prevalent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Widespread in a particular area or at a particular time."
+    },
+    "proclivity": {
+      "word": "Proclivity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A tendency to choose or do something regularly; an inclination."
+    },
+    "prodigal": {
+      "word": "Prodigal",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Spending money or resources freely and recklessly; wastefully extravagant."
+    },
+    "prodigious": {
+      "word": "Prodigious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Remarkably or impressively great in extent, size, or degree."
+    },
+    "profound": {
+      "word": "Profound",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Very great or intense; having or showing great knowledge or insight."
+    },
+    "proliferate": {
+      "word": "Proliferate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To increase rapidly in numbers; multiply."
+    },
+    "prolific": {
+      "word": "Prolific",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Producing much fruit, foliage, or many offspring; highly productive."
+    },
+    "propensity": {
+      "word": "Propensity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "An inclination or natural tendency to behave in a particular way."
+    },
+    "propitious": {
+      "word": "Propitious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Giving or indicating a good chance of success; favorable."
+    },
+    "prosaic": {
+      "word": "Prosaic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having the style or diction of prose; lacking poetic beauty; commonplace or dull."
+    },
+    "provincial": {
+      "word": "Provincial",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing the narrow-minded attitudes associated with living in a small area."
+    },
+    "prudent": {
+      "word": "Prudent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Acting with or showing care and thought for the future."
+    },
+    "pugnacious": {
+      "word": "Pugnacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Eager or quick to argue, quarrel, or fight."
+    },
+    "punctilious": {
+      "word": "Punctilious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Showing great attention to detail or correct behavior."
+    },
+    "quagmire": {
+      "word": "Quagmire",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A soft boggy area of land; a complex or hazardous situation."
+    },
+    "quandary": {
+      "word": "Quandary",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A state of perplexity or uncertainty over what to do in a difficult situation."
+    },
+    "quixotic": {
+      "word": "Quixotic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Exceedingly idealistic; unrealistic and impractical."
+    },
+    "ramification": {
+      "word": "Ramification",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A complex or unwelcome consequence of an action or event."
+    },
+    "rancor": {
+      "word": "Rancor",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Bitterness or resentfulness, especially when long-standing."
+    },
+    "ratify": {
+      "word": "Ratify",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To sign or give formal consent to a treaty, contract, or agreement, making it officially valid."
+    },
+    "recalcitrant": {
+      "word": "Recalcitrant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having an obstinately uncooperative attitude toward authority or discipline."
+    },
+    "reclusive": {
+      "word": "Reclusive",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Avoiding the company of other people; solitary."
+    },
+    "recondite": {
+      "word": "Recondite",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Little known; abstruse."
+    },
+    "redundant": {
+      "word": "Redundant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not or no longer needed or useful; superfluous."
+    },
+    "refute": {
+      "word": "Refute",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To prove a statement or theory to be wrong or false; disprove."
+    },
+    "reiterate": {
+      "word": "Reiterate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To say something again or a number of times, typically for emphasis or clarity."
+    },
+    "relegate": {
+      "word": "Relegate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To consign or dismiss to an inferior rank or position."
+    },
+    "relinquish": {
+      "word": "Relinquish",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To voluntarily cease to keep or claim; give up."
+    },
+    "renege": {
+      "word": "Renege",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To go back on a promise, undertaking, or contract."
+    },
+    "replete": {
+      "word": "Replete",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Filled or well-supplied with something."
+    },
+    "reprehensible": {
+      "word": "Reprehensible",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Deserving censure or condemnation."
+    },
+    "repudiate": {
+      "word": "Repudiate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To refuse to accept or be associated with; deny the truth or validity of."
+    },
+    "rescind": {
+      "word": "Rescind",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To revoke, cancel, or repeal a law, order, or agreement."
+    },
+    "reticent": {
+      "word": "Reticent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not revealing one's thoughts or feelings readily."
+    },
+    "rhetoric": {
+      "word": "Rhetoric",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The art of effective or persuasive speaking or writing; language designed to have a persuasive effect, often lacking sincerity."
+    },
+    "rigorous": {
+      "word": "Rigorous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Extremely thorough, exhaustive, or accurate."
+    },
+    "robust": {
+      "word": "Robust",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Strong and healthy; vigorous; able to withstand adverse conditions."
+    },
+    "rudimentary": {
+      "word": "Rudimentary",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Involving or limited to basic principles; undeveloped."
+    },
+    "ruminate": {
+      "word": "Ruminate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To think deeply about something."
+    },
+    "sacrosanct": {
+      "word": "Sacrosanct",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Regarded as too important or valuable to be interfered with."
+    },
+    "sagacious": {
+      "word": "Sagacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing keen mental discernment and good judgment; wise."
+    },
+    "salient": {
+      "word": "Salient",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Most noticeable or important."
+    },
+    "sanctimonious": {
+      "word": "Sanctimonious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Making a show of being morally superior to other people."
+    },
+    "sanguine": {
+      "word": "Sanguine",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Optimistic or positive, especially in an apparently bad or difficult situation."
+    },
+    "sardonic": {
+      "word": "Sardonic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Grimly mocking or cynical."
+    },
+    "scrupulous": {
+      "word": "Scrupulous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Diligent, thorough, and extremely attentive to details; very concerned to avoid doing wrong."
+    },
+    "scrutinize": {
+      "word": "Scrutinize",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To examine or inspect closely and thoroughly."
+    },
+    "secular": {
+      "word": "Secular",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Denoting attitudes, activities, or other things that have no religious or spiritual basis."
+    },
+    "serendipity": {
+      "word": "Serendipity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The occurrence and development of events by chance in a happy or beneficial way."
+    },
+    "skeptical": {
+      "word": "Skeptical",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not easily convinced; having doubts or reservations."
+    },
+    "sophistry": {
+      "word": "Sophistry",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The use of fallacious arguments, especially with the intention of deceiving."
+    },
+    "soporific": {
+      "word": "Soporific",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Tending to induce drowsiness or sleep."
+    },
+    "spurious": {
+      "word": "Spurious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not being what it purports to be; false or fake."
+    },
+    "stagnant": {
+      "word": "Stagnant",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Showing no activity; dull and sluggish."
+    },
+    "staunch": {
+      "word": "Staunch",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Loyal and committed in attitude."
+    },
+    "stigma": {
+      "word": "Stigma",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A mark of disgrace associated with a particular circumstance, quality, or person."
+    },
+    "stipulate": {
+      "word": "Stipulate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To demand or specify a requirement, typically as part of a bargain or agreement."
+    },
+    "strident": {
+      "word": "Strident",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Loud and harsh; grating; presenting a point of view in an excessively forceful way."
+    },
+    "stringent": {
+      "word": "Stringent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Strict, precise, and exacting."
+    },
+    "stymie": {
+      "word": "Stymie",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To prevent or hinder the progress of."
+    },
+    "subjugate": {
+      "word": "Subjugate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To bring under domination or control, especially by conquest."
+    },
+    "substantiate": {
+      "word": "Substantiate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To provide evidence to support or prove the truth of."
+    },
+    "subversive": {
+      "word": "Subversive",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Seeking or intended to undermine an established system or institution."
+    },
+    "succinct": {
+      "word": "Succinct",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Briefly and clearly expressed."
+    },
+    "superficial": {
+      "word": "Superficial",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Existing or occurring at or on the surface; not thorough or deep."
+    },
+    "superfluous": {
+      "word": "Superfluous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Unnecessary, especially through being more than enough."
+    },
+    "supersede": {
+      "word": "Supersede",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To take the place of a person or thing previously in authority or use; supplant."
+    },
+    "surmise": {
+      "word": "Surmise",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To suppose that something is true without having evidence to confirm it."
+    },
+    "surreptitious": {
+      "word": "Surreptitious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Kept secret, especially because it would not be approved of."
+    },
+    "susceptible": {
+      "word": "Susceptible",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Likely or liable to be influenced or harmed by a particular thing."
+    },
+    "sycophant": {
+      "word": "Sycophant",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A person who acts obsequiously toward someone important in order to gain advantage."
+    },
+    "synthesis": {
+      "word": "Synthesis",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The combination of ideas to form a theory or system."
+    },
+    "tacit": {
+      "word": "Tacit",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Understood or implied without being stated."
+    },
+    "taciturn": {
+      "word": "Taciturn",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Reserved or uncommunicative in speech; saying little."
+    },
+    "tangential": {
+      "word": "Tangential",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Diverging from a previous course or line; hardly touching a matter; peripheral."
+    },
+    "tantamount": {
+      "word": "Tantamount",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Equivalent in seriousness to; virtually the same as."
+    },
+    "temerity": {
+      "word": "Temerity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Excessive confidence or boldness; audacity."
+    },
+    "tenacious": {
+      "word": "Tenacious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Tending to keep a firm hold of something; persistent."
+    },
+    "tenuous": {
+      "word": "Tenuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Very weak or slight."
+    },
+    "terse": {
+      "word": "Terse",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Sparing in the use of words; abrupt."
+    },
+    "torpid": {
+      "word": "Torpid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Mentally or physically inactive; lethargic."
+    },
+    "tractable": {
+      "word": "Tractable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Easy to control or influence."
+    },
+    "transient": {
+      "word": "Transient",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Lasting only for a short time; impermanent."
+    },
+    "trepidation": {
+      "word": "Trepidation",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A feeling of fear or agitation about something that may happen."
+    },
+    "truculent": {
+      "word": "Truculent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Eager or quick to argue or fight; aggressively defiant."
+    },
+    "turgid": {
+      "word": "Turgid",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Swollen and distended; tediously pompous or bombastic in language."
+    },
+    "umbrage": {
+      "word": "Umbrage",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Offense or annoyance."
+    },
+    "unanimous": {
+      "word": "Unanimous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Fully in agreement."
+    },
+    "undermine": {
+      "word": "Undermine",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To lessen the effectiveness, power, or ability of, especially gradually or insidiously."
+    },
+    "unequivocal": {
+      "word": "Unequivocal",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Leaving no doubt; unambiguous."
+    },
+    "untenable": {
+      "word": "Untenable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Not able to be maintained or defended against attack or objection."
+    },
+    "urbane": {
+      "word": "Urbane",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Suave, courteous, and refined in manner."
+    },
+    "usurp": {
+      "word": "Usurp",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To take a position of power or importance illegally or by force."
+    },
+    "vacillate": {
+      "word": "Vacillate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To alternate or waver between different opinions or actions; be indecisive."
+    },
+    "vacuous": {
+      "word": "Vacuous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing a lack of thought or intelligence; mindless."
+    },
+    "venerate": {
+      "word": "Venerate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To regard with great respect; revere."
+    },
+    "veracity": {
+      "word": "Veracity",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "Conformity to facts; accuracy; habitual truthfulness."
+    },
+    "verbose": {
+      "word": "Verbose",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Using or expressed in more words than are needed."
+    },
+    "vernacular": {
+      "word": "Vernacular",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The language or dialect spoken by the ordinary people in a particular country or region."
+    },
+    "versatile": {
+      "word": "Versatile",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Able to adapt or be adapted to many different functions or activities."
+    },
+    "viable": {
+      "word": "Viable",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Capable of working successfully; feasible."
+    },
+    "vicarious": {
+      "word": "Vicarious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Experienced in the imagination through the feelings or actions of another person."
+    },
+    "vicissitude": {
+      "word": "Vicissitude",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "A change of circumstances or fortune, typically one that is unwelcome or unpleasant."
+    },
+    "vilify": {
+      "word": "Vilify",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To speak or write about in an abusively disparaging manner."
+    },
+    "vindicate": {
+      "word": "Vindicate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To clear someone of blame or suspicion; show to be right or justified."
+    },
+    "virulent": {
+      "word": "Virulent",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Extremely severe or harmful in its effects; bitterly hostile."
+    },
+    "visceral": {
+      "word": "Visceral",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Relating to deep inward feelings rather than to the intellect."
+    },
+    "vitiate": {
+      "word": "Vitiate",
+      "category": "Vocabulary",
+      "pos": "verb",
+      "meaning": "To spoil or impair the quality or efficiency of."
+    },
+    "vitriolic": {
+      "word": "Vitriolic",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Filled with bitter criticism or malice."
+    },
+    "vociferous": {
+      "word": "Vociferous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Vehement or clamorous; loud and insistent."
+    },
+    "voracious": {
+      "word": "Voracious",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Wanting or devouring great quantities of food or knowledge."
+    },
+    "whimsical": {
+      "word": "Whimsical",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Playfully quaint or fanciful, especially in an appealing and amusing way."
+    },
+    "zealous": {
+      "word": "Zealous",
+      "category": "Vocabulary",
+      "pos": "adjective",
+      "meaning": "Having or showing great energy or enthusiasm in pursuit of a cause or objective."
+    },
+    "zenith": {
+      "word": "Zenith",
+      "category": "Vocabulary",
+      "pos": "noun",
+      "meaning": "The time at which something is most powerful or successful; the peak."
+    }
+  }
+}

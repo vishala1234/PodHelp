@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodHelp</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="logo-dot">P</div>
+        <div>
+          <h1>PodHelp</h1>
+          <p class="subtitle">Podcast Terminology Assistant</p>
+        </div>
+      </div>
+      <label class="switch" title="Enable/Disable PodHelp on YouTube">
+        <input type="checkbox" id="toggleEnabled" />
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <div class="status-bar" id="statusBar">
+      <span class="status-indicator" id="statusIndicator"></span>
+      <span id="statusText">Checking YouTube tab...</span>
+      <button id="testDemoBtn" class="btn-mini" title="Show a sample pop-up on YouTube">Test Pop-up</button>
+    </div>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="recent">Captured</button>
+      <button class="tab" data-tab="dictionary">Dictionary (<span id="dictCount">0</span>)</button>
+      <button class="tab" data-tab="settings">Settings</button>
+    </nav>
+
+    <main class="tab-content active" id="tab-recent">
+      <div class="section-header">
+        <span>Words Heard in Podcasts</span>
+        <button id="clearHistoryBtn" class="link-btn">Clear</button>
+      </div>
+      <div id="recentList" class="card-list">
+        <div class="empty-state">
+          Play a YouTube podcast with PodHelp ON. Tough words &amp; meanings will appear here and pop up on your video!
+        </div>
+      </div>
+    </main>
+
+    <main class="tab-content" id="tab-dictionary">
+      <div class="search-row">
+        <input type="text" id="dictSearch" placeholder="Search 390+ terms..." />
+      </div>
+      <details class="add-word-box">
+        <summary>+ Add Custom Word to Dictionary</summary>
+        <form id="addWordForm">
+          <input type="text" id="newWord" placeholder="Word or phrase (e.g. Epistemology)" required />
+          <div class="row-2">
+            <input type="text" id="newCategory" placeholder="Category (e.g. Tech)" value="Custom" />
+            <input type="text" id="newPos" placeholder="Part of speech" value="noun" />
+          </div>
+          <textarea id="newMeaning" rows="2" placeholder="Clear meaning..." required></textarea>
+          <button type="submit" class="btn-primary">Save to Dictionary</button>
+        </form>
+      </details>
+      <div id="dictList" class="card-list"></div>
+    </main>
+
+    <main class="tab-content" id="tab-settings">
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">Auto-enable YouTube Captions (CC)</div>
+          <div class="setting-desc">Automatically turns on YouTube subtitles so PodHelp can listen in real time.</div>
+        </div>
+        <input type="checkbox" id="toggleAutoCC" />
+      </div>
+
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">Auto-learn Rare Words Online</div>
+          <div class="setting-desc">Looks up unknown long words via Dictionary API and saves them locally.</div>
+        </div>
+        <input type="checkbox" id="toggleOnlineLookup" />
+      </div>
+
+      <div class="setting-item">
+        <div>
+          <div class="setting-title">Pop-up Position on Video</div>
+          <div class="setting-desc">Choose where terminology cards appear while watching.</div>
+        </div>
+        <select id="overlayPosition">
+          <option value="top-right">Top-Right (Upside Pop-up)</option>
+          <option value="side-panel">Side Floating Panel</option>
+        </select>
+      </div>
+
+      <div class="export-row">
+        <button id="exportDictBtn" class="btn-secondary">Export Dictionary (.json)</button>
+      </div>
+    </main>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
